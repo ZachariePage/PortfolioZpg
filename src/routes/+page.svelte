@@ -7,14 +7,9 @@
     import slimeslice from "$lib/images/slimeslice.png";
     import marteau from "$lib/images/WIP.jpg";
     import Groove from "$lib/images/Groove.png"
-    import ubi from "$lib/images/ubi.jpg"
-    import sand from "$lib/images/sabd.png"
-    import dice from "$lib/images/dice.png"
-    import abi from "$lib/images/abiku.png"
-    import swarm from "$lib/images/swarm.png"
     import projetequipe from "$lib/data/projetequipe.json";
     import Projetequipetest from "$lib/projetequipetest.svelte";
-    import CV from "$lib/images/CV.pdf";
+    import Featured from "$lib/featured.svelte";
     import '../app.css';
     export const prerender = true;
 
@@ -36,14 +31,16 @@
         </div>
       </div>
       {#key lang}
-        <HeaderPortfolio {lang}{CV}/>
+        <HeaderPortfolio {lang}/>
       {/key}
+      <Featured {lang}/>
         <Line />
         <Apropos {lang}/>
         <Line />
+        
         <section id="experience" class="mb-16 scroll-mt-16 lg:scroll-mt-24" aria-label="Work experience">
 
-          <h2 class="mt-3  text-xl font-medium tracking-tight text-orange-500 sm:text-3xl mb-10  sm:block">{lang ? "Projets" : "Projects"}</h2>
+          <h2 class="mt-3  text-xl font-medium tracking-tight text-yellow-700 sm:text-3xl mb-10  sm:block">{lang ? "Projets" : "Projects"}</h2>
           <ol class="group/list">
             {#key lang}
           {#each sections as {descriptionfr, titre, descriptioneng, position, programme, image,url, urlgit, positioneng}, index}
@@ -58,7 +55,7 @@
           <ol class="group/list space-y-12 lg:space-y-0 lg:flex lg:flex-row lg:gap-12 lg:justify-around">
             {#key lang}
              {#each projetequipe as {descriptionfr, descriptioneng,titre, position, programme, image, url, urlgit,urlvideo, positioneng}, index}
-            <Projetequipetest {descriptionfr} {descriptioneng} {lang} {position}{titre}{programme}{marteau}{image} {url}{urlgit}{urlvideo}{slimeslice}{positioneng}{dice}{swarm}{ubi}{sand}{abi}/>
+            <Projetequipetest {descriptionfr} {descriptioneng} {lang} {position}{titre}{programme}{marteau}{image} {url}{urlgit}{urlvideo}{slimeslice}{positioneng}/>
             {/each}
             {/key}
           </ol>

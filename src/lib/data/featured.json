@@ -1,0 +1,22 @@
+[
+  {
+    "titre": "Sly n' Ky: Jouet 2 en 1",
+    "descriptionfr": "Jeu de plateforme 3D en coopération locale : deux joueurs reliés par un slinky traversent une gigantesque machine à friandises.",
+    "descriptioneng": "A 3D local co-op platformer where two players tied to a slinky travel through a giant candy machine.",
+    "role": "Programmeur gameplay",
+    "roleeng": "Gameplay programmer",
+    "tools": ["Unity", "Perforce", "C#"],
+    "image": "/PortfolioZpg/_app/immutable/assets/ubi.Vwr2BwH8.jpg",
+    "link": "https://www.therookies.co/projects/105965"
+  },
+  {
+    "titre": "DiceTact",
+    "descriptionfr": "Dans une campagne façon D&D, des héros transportent le Dé du Destin en utilisant des dés élémentaires, face à un Maître de jeu adverse.",
+    "descriptioneng": "In a D&D-style campaign, heroes carry the Die of Destiny using elemental dice, against an opposing Game Master.",
+    "role": "Programmeur gameplay",
+    "roleeng": "Gameplay programmer",
+    "tools": ["Unreal", "Perforce", "C++"],
+    "image": "/PortfolioZpg/_app/immutable/assets/dice.2-8_Gucm.png",
+    "link": "https://www.therookies.co/projects/105966"
+  }
+]

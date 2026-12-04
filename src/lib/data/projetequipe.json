@@ -1,6 +1,7 @@
 [
     {
         "titre": "Slime & Slice",
+        "featured": false,
         "descriptionfr": "Dans Slime and Slice, vous êtes deux aventuriers fauchés qui se lancent dans l'exploration du terrible et dangereux donjon de Basilis. Or, pour gagner de l'argent, vous décidez d'ouvrir, au travers de votre exploration, une pizzeria pour aventuriers affamés. En plus de faire des pizzas pour les différentes races explorant le donjon, vous devez subjuguer les hordes de slimes qui l'habitent. Néanmoins, cela vous arrange, car en plus des ingrédients uniques offerts au sein de Basilis, l'ingrédient secret de votre fameuse sauce n'est nul autre que le jus de ces pestes qui pullulent. Coupez, cuisinez et servez les pizzas les plus fantastiques de Basilis dans S&S (Slime & Slice)!",
         "descriptioneng": "In Slime and Slice, you are two broke adventurers who set out to explore the terrible and dangerous dungeon of Basilis. However, to earn some money, you decide to open a pizzeria for hungry adventurers as you progress through your exploration. In addition to making pizzas for the various races exploring the dungeon, you must subdue the hordes of slimes that inhabit it. This actually works in your favor, because alongside the unique ingredients found in Basilis, the secret ingredient of your famous sauce is none other than the juice of these pesky creatures swarming everywhere. Slice, cook, and serve the most fantastic pizzas in Basilis in S&S (Slime & Slice)!",
         "position": {
@@ -24,6 +25,7 @@
     ,
     {
         "titre": "Groove Meter",
+        "featured": false,
         "descriptionfr": "Game Jam UQAT – Hiver 2025. Dans ce projet, j’ai conceptualisé et développé les systèmes du personnage, la jauge de groove ainsi que l’intelligence artificielle du boss.",
         "descriptioneng": "UQAT Game Jam – Winter 2025. In this project, I designed and developed the character systems, the groove meter, and the boss’s artificial intelligence.",
         "position": {
@@ -44,6 +46,7 @@
     },
     {
         "titre": "Sly n' Ky: Jouet 2 en 1",
+        "featured": true,
         "descriptionfr": "Lancez-vous dans une toute nouvelle aventure vidéoludique avec notre duo de jouets adorés des années 80 : *Sly n' Ky*. Dans ce jeu de plateforme en 3D, deux joueurs sont reliés aux extrémités d'un slinky et progressent à travers une gigantesque machine à friandises, parsemée de pièces et de bonbons. C'est un jeu en coopération locale où vous devrez faire équipe avec votre partenaire pour atteindre la fin du parcours et savourer ensemble de délicieuses confiseries !",
         "descriptioneng": "Play a brand-new video game adventure with our beloved 80s toy duo: Sly n' Ky, a 3D platformer in which two players are tied to both ends of a slinky, trailing along the path of a gigantic candy machine, with coins and candy on their path. It's a local couch co-op game where you need your partner to reach the end and eat delicious candies together!",
         "position": {
@@ -64,6 +67,7 @@
     },
     {
         "titre": "DiceTact",
+        "featured": true,
         "descriptionfr": "Dans une campagne D&D-esque, des héros sont chargés de transporter le Dé du Destin jusqu’au plus au point du royaume afin de le rouler et faire un souhait.Pour accomplir cette quête, on incarne une troupe de héros auxquels sont confiés des dés spéciaux, capables de canaliser le pouvoir des éléments. Grâce à eux, ils peuvent lancer différents sorts et utiliser leurs pouvoirs au combat.Mais sur leur chemin se dressent des forces ténébreuses, attirées par la puissance du précieux Dé du Destin et prêtes à tout pour s’en emparer.En réalité, il s'agit de vous contre le Maitre de jeu orchestrant ces assauts. Faites preuvent de stratégie et menez vous héros à la victoire!",
         "descriptioneng": "In a D&D-style campaign, heroes are tasked with transporting the Die of Destiny to the kingdom's highest peak to roll it and make a wish. To complete this quest, you play as a band of heroes entrusted with special dice capable of channeling elemental power. These dice allow them to cast various spells and unleash their powers in combat. However, dark forces stand in their path drawn by the might of the precious Die of Destiny and willing to do whatever it takes to seize it. Ultimately, it is a battle between you and the Game Master orchestrating these assaults. Employ strategy and lead your heroes to victory!",
         "position": {
