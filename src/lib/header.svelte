@@ -1,4 +1,5 @@
 <script>
+  import { base } from "$app/paths";
   import {headerText} from "$lib/data/localization.json"
   export let CV;
   export let lang;
@@ -32,7 +33,7 @@
     </p>
     <ul class="ml-1 mt-8 flex items-center" aria-label="social media">
       <li class="mr-5 text-xs">
-        <a href="/images/CV.pdf" class="block hover:text-purple-300">
+        <a href="{base}/images/CV.pdf" class="block hover:text-purple-300">
           <span class="sr-only"></span>
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" x2="8" y1="13" y2="13"></line><line x1="16" x2="8" y1="17" y2="17"></line><line x1="10" x2="8" y1="9" y2="9"></line></svg>
         </a>
