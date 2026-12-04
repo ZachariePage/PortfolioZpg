@@ -1,4 +1,5 @@
 <script>
+    import { base } from "$app/paths";
     export let descriptionfr;
     export let descriptioneng;
     export let lang;
@@ -26,7 +27,7 @@
         <h2 class=" hidden sm:block mt-3 text-lg font-medium tracking-tight text-yellow-700 sm:text  sm:block s-y_bCXRrkrYfP">{titre}</h2>
         <header class="z-10 mb-2 mt-1 text-xs font-semibold uppercase tracking-wide text-gray-500 sm:col-span-2">
             {lang ? "Projets multimedia" : "Multimedia Projects"}
-            <img src="{image}" alt="" class="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 lg:max-h-72 lg:min-h-72">
+            <img src="{base}{image}" alt="" class="rounded border-2 border-slate-200/10 transition group-hover:border-slate-200/30 sm:order-1 sm:col-span-2 sm:translate-y-1 lg:max-h-72 lg:min-h-72">
         </header>
     </div>
     <div>

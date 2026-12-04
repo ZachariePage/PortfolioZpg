@@ -6,7 +6,7 @@
     "role": "Programmeur gameplay",
     "roleeng": "Gameplay programmer",
     "tools": ["Unity", "Perforce", "C#"],
-    "image": "/PortfolioZpg/images/ubi.jpg",
+    "image": "/images/ubi.jpg",
     "link": "https://www.therookies.co/projects/105965"
   },
   {
@@ -16,7 +16,7 @@
     "role": "Programmeur gameplay",
     "roleeng": "Gameplay programmer",
     "tools": ["Unreal", "Perforce", "C++"],
-    "image": "/PortfolioZpg/images/dice.png",
+    "image": "/images/dice.png",
     "link": "https://www.therookies.co/projects/105966"
   }
 ]

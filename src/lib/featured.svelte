@@ -1,4 +1,5 @@
 <script>
+  import { base } from "$app/paths";
   import featured from "$lib/data/featured.json";
   export let lang;
 </script>
@@ -15,7 +16,7 @@
           href={p.link}
           class="group flex h-full flex-col overflow-hidden rounded-lg border border-slate-200/10 bg-slate-800/30 transition hover:border-orange-300/40 hover:bg-slate-800/60"
         >
-          <img src={p.image} alt={p.titre} class="h-56 w-full object-cover" />
+          <img src="{base}{p.image}" alt={p.titre} class="h-56 w-full object-cover" />
           <div class="flex flex-1 flex-col p-5">
             <h3 class="text-lg font-medium text-yellow-700 sm:text-2xl">{p.titre}</h3>
             <div class="mt-1 text-sm font-medium text-gray-200">{lang ? p.role : p.roleeng}</div>
